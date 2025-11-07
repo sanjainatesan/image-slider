@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image slider Level 1</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- 1st section -->
+    <div class="page-header">
+      <img src="Assets/logo/wsa-logo.svg" alt="" />
+      <h1 class="title">IMAGE CAROUSEL</h1>
+    </div>
+
+    <!-- 2nd section -->
+    <section class="carousel-wrapper">
+      <div class="carousel-slide-container">
+        <button class="prev-btn" onclick="changeSlide(-1)">
+          <img src="Assets/icons/arrow-prev.svg" alt="prev-btn" />
+        </button>
+        <img src="Assets/images/slide1.png" alt="slide 1" class="slide" />
+        <img src="Assets/images/slide2.png" alt="slide 2" class="slide" />
+        <img src="Assets/images/slide3.png" alt="slide 3" class="slide" />
+        <button class="next-btn" onclick="changeSlide(1)">
+          <img src="Assets/icons/arrow-next.svg" alt="next-btn" />
+        </button>
+      </div>
+
+      <div class="carousel-dots">
+        <span class="dot dot-active"></span>
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+      </div>
+    </section>
+
+    <!-- 3rd section -->
+
+    <p class="copyrigth-text">&copy; 2025 WSA, All Rigths Reserved</p>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
